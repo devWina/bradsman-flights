@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Mountain landscape with a plane and a traveler holding balloons">
+  <!-- Sky -->
+  <rect width="1200" height="300" fill="#212529"/>
+  <path d="M40 0 H1160 V260 H40 Z" fill="#495057"/>
+
+  <!-- Sun -->
+  <circle cx="420" cy="95" r="48" fill="#3d4349"/>
+
+  <!-- Plane -->
+  <g transform="translate(760 42) rotate(-18)" fill="#adb5bd">
+    <path d="M-22 0 Q-22 -3 -18 -3 H16 Q24 -3 26 0 Q24 3 16 3 H-18 Q-22 3 -22 0 Z"/>
+    <path d="M-2 -2 L8 -18 H13 L8 -2 Z"/>
+    <path d="M-2 2 L8 18 H13 L8 2 Z"/>
+    <path d="M-20 -1 L-24 -10 H-20 L-14 -1 Z"/>
+  </g>
+
+  <!-- Clouds behind the mountains -->
+  <g fill="#2b3035">
+    <circle cx="210" cy="175" r="45"/>
+    <circle cx="265" cy="150" r="40"/>
+    <circle cx="320" cy="160" r="38"/>
+    <circle cx="520" cy="150" r="36"/>
+    <circle cx="570" cy="125" r="42"/>
+    <circle cx="625" cy="140" r="40"/>
+    <circle cx="680" cy="150" r="34"/>
+    <circle cx="945" cy="160" r="38"/>
+    <circle cx="995" cy="140" r="40"/>
+    <circle cx="1045" cy="165" r="36"/>
+    <rect x="170" y="170" width="900" height="60"/>
+  </g>
+
+  <!-- Mountains -->
+  <g>
+    <!-- small left -->
+    <path d="M250 225 L355 130 L470 225 Z" fill="#868e96"/>
+    <path d="M355 130 L320 190 L345 200 L300 225 H250 Z" fill="#ced4da"/>
+    <path d="M355 130 L370 160 L362 175 Z" fill="#dee2e6"/>
+
+    <!-- middle -->
+    <path d="M380 225 L525 100 L690 225 Z" fill="#6c757d"/>
+    <path d="M525 100 L480 170 L510 180 L455 225 H380 Z" fill="#adb5bd"/>
+    <path d="M525 100 L548 128 L532 140 L540 155 L512 135 Z" fill="#dee2e6"/>
+
+    <!-- big right -->
+    <path d="M560 225 L820 70 L1040 225 Z" fill="#868e96"/>
+    <path d="M820 70 L735 150 L775 160 L700 225 H560 Z" fill="#ced4da"/>
+    <path d="M820 70 L850 100 L830 110 L845 128 L805 98 Z" fill="#f1f3f5"/>
+  </g>
+
+  <!-- Rolling ground -->
+  <path d="M40 300 V230 Q200 200 360 225 Q520 245 640 215 Q760 190 900 205 Q1040 220 1160 200 V300 Z" fill="#212529"/>
+
+  <!-- Path leading to the traveler -->
+  <path d="M600 300 Q680 270 790 250 Q860 238 930 236 Q980 236 1000 242 Q930 246 860 256 Q760 272 700 300 Z" fill="#495057"/>
+
+  <!-- Grass tufts -->
+  <g stroke="#212529" stroke-width="3" stroke-linecap="round">
+    <path d="M420 232 l-4 -14 M426 232 l2 -16 M432 232 l6 -12"/>
+    <path d="M610 222 l-4 -12 M616 222 l2 -15 M622 222 l5 -10"/>
+    <path d="M700 205 l-3 -12 M706 205 l2 -14 M712 205 l5 -10"/>
+    <path d="M1080 210 l-4 -13 M1086 210 l2 -15 M1092 210 l6 -11"/>
+  </g>
+
+  <!-- Traveler with balloons -->
+  <g>
+    <!-- balloon strings -->
+    <g stroke="#ced4da" stroke-width="1.2" fill="none">
+      <path d="M902 160 L905 92"/>
+      <path d="M902 160 L928 82"/>
+      <path d="M902 160 L882 88"/>
+      <path d="M902 160 L920 108"/>
+      <path d="M902 160 L940 104"/>
+      <path d="M902 160 L893 110"/>
+    </g>
+    <!-- balloons -->
+    <ellipse cx="905" cy="78" rx="12" ry="15" fill="#4285f4"/>
+    <ellipse cx="928" cy="68" rx="12" ry="15" fill="#fbbc04"/>
+    <ellipse cx="882" cy="74" rx="11" ry="14" fill="#fbbc04"/>
+    <ellipse cx="920" cy="95" rx="12" ry="15" fill="#ea4335"/>
+    <ellipse cx="942" cy="90" rx="11" ry="14" fill="#fbbc04"/>
+    <ellipse cx="892" cy="97" rx="11" ry="14" fill="#ea4335"/>
+
+    <!-- adult -->
+    <path d="M868 210 L874 245 H884 L881 212 Z" fill="#fbbc04"/>
+    <path d="M880 210 L892 244 H902 L892 210 Z" fill="#f59f00"/>
+    <path d="M866 168 Q878 160 890 168 L894 214 H864 Z" fill="#4285f4"/>
+    <path d="M888 170 L902 160" stroke="#f4c7b0" stroke-width="5" stroke-linecap="round"/>
+    <path d="M868 172 L856 150" stroke="#f4c7b0" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="878" cy="154" r="9" fill="#f4c7b0"/>
+    <path d="M870 152 Q872 140 884 144 Q900 148 912 140 Q904 156 886 154 Z" fill="#ea4335"/>
+    <rect x="862" y="244" width="13" height="4" rx="2" fill="#212529"/>
+    <rect x="889" y="243" width="13" height="4" rx="2" fill="#212529"/>
+
+    <!-- child -->
+    <path d="M908 222 L908 246 H915 L915 222 Z M917 222 L919 246 H926 L923 222 Z" fill="#343a40"/>
+    <path d="M905 200 Q915 194 925 200 L926 224 H905 Z" fill="#34a853"/>
+    <path d="M906 204 L898 196" stroke="#f4c7b0" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="915" cy="190" r="7" fill="#f4c7b0"/>
+    <path d="M908 188 Q915 180 922 188 Z" fill="#7a4b2a"/>
+  </g>
+
+  <!-- Left forest -->
+  <g fill="#212529">
+    <path d="M0 0 H70 L95 40 L60 30 L110 120 L70 105 L130 230 L0 260 Z"/>
+    <path d="M90 300 L140 70 L190 300 Z"/>
+    <path d="M150 300 L190 140 L230 300 Z"/>
+    <path d="M0 300 L60 120 L120 300 Z"/>
+  </g>
+  <g stroke="#6c757d" stroke-width="1.5" fill="none">
+    <path d="M60 280 V40 M60 90 l-18 -16 M60 130 l18 -18 M60 180 l-20 -20"/>
+    <path d="M110 280 V110 M110 150 l14 -14 M110 200 l-16 -14"/>
+    <path d="M30 280 V150 M30 190 l12 -14"/>
+  </g>
+
+  <!-- Right forest -->
+  <g fill="#212529">
+    <path d="M1200 0 H1130 L1105 40 L1140 30 L1090 120 L1130 105 L1070 230 L1200 260 Z"/>
+    <path d="M1110 300 L1060 60 L1010 300 Z"/>
+    <path d="M1050 300 L1015 150 L980 300 Z"/>
+    <path d="M1200 300 L1150 110 L1090 300 Z"/>
+  </g>
+  <g stroke="#6c757d" stroke-width="1.5" fill="none">
+    <path d="M1140 280 V50 M1140 100 l18 -16 M1140 150 l-18 -18 M1140 200 l20 -20"/>
+    <path d="M1090 280 V120 M1090 160 l-14 -14 M1090 210 l16 -14"/>
+    <path d="M1175 280 V160 M1175 200 l-12 -14"/>
+  </g>
+</svg>
