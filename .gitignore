@@ -18,6 +18,11 @@
 .env.test.local
 .env.production.local
 
+# personal notes and practice files
+/docs
+/src/pages/StudyRoute.jsx
+*.practice.jsx
+
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
