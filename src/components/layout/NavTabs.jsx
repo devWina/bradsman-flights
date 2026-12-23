@@ -10,10 +10,9 @@ const NavTabs = () => {
         end
         icon={<MdFlight className='rotate-45' />}
         label='Flights'
-        
       />
-      <NavTab to='/search' icon={<MdHotel />} label='Hotels' />
-      <NavTab to='/explore' icon={<MdHouse />} label='Holiday rentals' />
+      <NavTab to='/hotel' icon={<MdHotel />} label='Hotels' />
+      <NavTab to='/rentals' icon={<MdHouse />} label='Holiday rentals' />
     </nav>
   );
 };
