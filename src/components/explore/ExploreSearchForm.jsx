@@ -23,7 +23,6 @@ export default function ExploreSearchForm() {
   } = useExploreSearch();
 
   const tripIcon = trip === 'round' ? <MdSyncAlt /> : <MdEast />;
-  console.log('Form rendered');
   return (
     <div className='py-4'>
       <div>

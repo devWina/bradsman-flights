@@ -5,7 +5,7 @@ export default function DestinationView() {
 
   return (
     <div className='py-4'>
-      <Link to='explore' className='text-accent'>
+      <Link to='/explore' className='text-accent'>
         ← Back
       </Link>
       <h2 className='mt-4 text-2xl'>Destination:{code}</h2>
