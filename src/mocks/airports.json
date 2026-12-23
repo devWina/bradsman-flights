@@ -1,0 +1,17 @@
+[
+  { "code": "LOS", "name": "Murtala Muhammed International", "city": "Lagos", "country": "Nigeria" },
+  { "code": "ABV", "name": "Nnamdi Azikiwe International", "city": "Abuja", "country": "Nigeria" },
+  { "code": "PHC", "name": "Port Harcourt International", "city": "Port Harcourt", "country": "Nigeria" },
+  { "code": "KAN", "name": "Mallam Aminu Kano International", "city": "Kano", "country": "Nigeria" },
+  { "code": "ENU", "name": "Akanu Ibiam International", "city": "Enugu", "country": "Nigeria" },
+  { "code": "ACC", "name": "Kotoka International", "city": "Accra", "country": "Ghana" },
+  { "code": "NBO", "name": "Jomo Kenyatta International", "city": "Nairobi", "country": "Kenya" },
+  { "code": "JNB", "name": "O. R. Tambo International", "city": "Johannesburg", "country": "South Africa" },
+  { "code": "LHR", "name": "Heathrow", "city": "London", "country": "United Kingdom" },
+  { "code": "CDG", "name": "Charles de Gaulle", "city": "Paris", "country": "France" },
+  { "code": "MXP", "name": "Malpensa", "city": "Milan", "country": "Italy" },
+  { "code": "DXB", "name": "Dubai International", "city": "Dubai", "country": "United Arab Emirates" },
+  { "code": "JFK", "name": "John F. Kennedy International", "city": "New York", "country": "United States" },
+  { "code": "IAD", "name": "Dulles International", "city": "Washington", "country": "United States" },
+  { "code": "HND", "name": "Haneda", "city": "Tokyo", "country": "Japan" }
+]
