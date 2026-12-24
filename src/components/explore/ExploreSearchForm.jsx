@@ -1,3 +1,4 @@
+import { useNavigate } from 'react-router';
 import { useExploreSearch } from '../../context/ExploreSearchContext';
 import { MdEast, MdSyncAlt } from 'react-icons/md';
 import Dropdown from '../ui/Dropdown';
@@ -6,7 +7,8 @@ import AirportInput from '../search/AirportInput';
 import { TRIP_TYPES, CABINS } from '../search/SearchForm';
 import ExploreDatePicker from './ExploreDatePicker';
 
-export default function ExploreSearchForm() {
+export default function ExploreSearchForm({ fromInputRef }) {
+  const navigate = useNavigate();
   const {
     trip,
     setTrip,
@@ -16,11 +18,15 @@ export default function ExploreSearchForm() {
     setPassengers,
     from,
     setFrom,
-    to,
-    setTo,
     dates,
     setDates,
   } = useExploreSearch();
+
+  // The chosen destination lives in the URL (/explore/LHR), not in state,
+  // so picking one just opens its page and this field stays empty.
+  function handleDestinationChange(airport) {
+    if (airport) navigate(`/explore/${airport.code}`);
+  }
 
   const tripIcon = trip === 'round' ? <MdSyncAlt /> : <MdEast />;
   return (
@@ -48,13 +54,13 @@ export default function ExploreSearchForm() {
             label='Where from?'
             value={from}
             onChange={setFrom}
-            excludeCode={to?.code}
+            inputRef={fromInputRef}
           />
 
           <AirportInput
             label='Where to?'
-            value={to}
-            onChange={setTo}
+            value={null}
+            onChange={handleDestinationChange}
             excludeCode={from?.code}
           />
         </div>

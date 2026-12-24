@@ -1,31 +1,30 @@
-import { Link } from 'react-router';
+import { useRef } from 'react';
+import { useExploreSearch } from '../../context/ExploreSearchContext';
+import DestinationList from './DestinationList';
+import ExploreEmptyState from './ExploreEmptyState';
+import ExploreFilters from './ExploreFilters';
 import ExploreSearchForm from './ExploreSearchForm';
 
 export default function ExploreHome() {
+  const { from } = useExploreSearch();
+
+  // Holds the real "Where from?" <input>. ExploreSearchForm passes this ref
+  // down to it, and React fills in .current once the input is on the page.
+  const fromInputRef = useRef(null);
+
+  function handleGetStarted() {
+    fromInputRef.current?.focus();
+  }
+
   return (
     <>
-      <ExploreSearchForm />
-      <div className='border-y border-line py-3 text-sm text-ink-muted'>
-        Filters coming soon
-      </div>
-
-      <ul className='space-y-2 py-4'>
-        <li>
-          <Link to='/explore/LHR' className='text-accent'>
-            London (LHR)
-          </Link>
-        </li>
-        <li>
-          <Link to='/explore/DXB' className='text-accent'>
-            Dubai (DXB)
-          </Link>
-        </li>
-        <li>
-          <Link to='/explore/XYZ' className='text-accent'>
-            YIKES (XYZ)
-          </Link>
-        </li>
-      </ul>
+      <ExploreSearchForm fromInputRef={fromInputRef} />
+      <ExploreFilters />
+      {from ? (
+        <DestinationList />
+      ) : (
+        <ExploreEmptyState onGetStarted={handleGetStarted} />
+      )}
     </>
   );
 }
